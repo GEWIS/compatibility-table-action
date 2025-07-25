@@ -1,23 +1,19 @@
-name: The name of your action here
-description: Provide a description here
-author: Your name or organization here
+name: Compatibility Table
+description: 'A Github Action that keeps a compatibility table in a given markdown file up to date by changing a README.'
+author: Roy Kakkenberg - Study Association GEWIS
 
-# Add your action's branding here. This will appear on the GitHub Marketplace.
-branding:
-  icon: heart
-  color: red
-
-# Define your inputs here.
 inputs:
-  milliseconds:
-    description: Your input description here
+  source-repo:
+    description: 'Path to the source repository to fetch the latest tag. Mutually exclusive with source-version.'
+  source-version:
+    description: 'New version number to be added to the compatibility table. Mutually exclusive with source-repo.'
+  readme:
+    description: 'Path to the markdown file that is to be updated.'
     required: true
-    default: '1000'
-
-# Define your outputs here.
-outputs:
-  time:
-    description: Your output description here
+  dependency-repo:
+    description: 'Path to the dependency repository to fetch the latest tag. Mutually exclusive with dependency-version'
+  dependency-version:
+    description: 'Version number that the new source version is compatible with. Mutually exclusive with dependency-repo'
 
 runs:
   using: node20
