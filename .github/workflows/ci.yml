@@ -53,8 +53,10 @@ jobs:
         id: test-action
         uses: ./
         with:
-          milliseconds: 2000
+          readme: test/TEST_INPUT.md
+          source-version: v9.9.9
+          dependency-version: v9.9.9
 
-      - name: Print Output
-        id: output
-        run: echo "${{ steps.test-action.outputs.time }}"
+      - name: Check result
+        id: check-result
+        run: diff test/TEST_OUTPUT.md test/TEST_OUTPUT.md
