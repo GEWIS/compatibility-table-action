@@ -13,8 +13,6 @@ it is generated from.
 
 | Path                   | Description                                              |
 | ---------------------- | -------------------------------------------------------- |
-| `__fixtures__/`        | Unit Test Fixtures                                       |
-| `__tests__/`           | Unit Tests                                               |
 | `.devcontainer/`       | Development Container Configuration                      |
 | `.github/`             | GitHub Configuration                                     |
 | `.licenses/`           | License Information                                      |
@@ -31,7 +29,6 @@ it is generated from.
 | `action.yml`           | GitHub Action Metadata                                   |
 | `CODEOWNERS`           | Code Owners File                                         |
 | `eslint.config.mjs`    | ESLint Configuration                                     |
-| `jest.config.js`       | Jest Configuration                                       |
 | `LICENSE`              | License File                                             |
 | `package.json`         | NPM Package Configuration                                |
 | `README.md`            | Project Documentation                                    |
@@ -47,17 +44,6 @@ Install dependencies by running:
 ```bash
 npm install
 ```
-
-## Testing
-
-Ensure all unit tests pass by running:
-
-```bash
-npm run test
-```
-
-Unit tests should exist in the `__tests__` directory. They are powered by
-`jest`. Fixtures should be placed in the `__fixtures__` directory.
 
 ## Bundling
 
@@ -82,16 +68,11 @@ npm run bundle
 - Keep functions focused and manageable
 - Use descriptive variable and function names that clearly convey their purpose
 - Use JSDoc comments to document functions, classes, and complex logic
-- After doing any refactoring, ensure to run `npm run test` to ensure that all
-  tests still pass and coverage requirements are met
 - When suggesting code changes, always opt for the most maintainable approach.
   Try your best to keep the code clean and follow "Don't Repeat Yourself" (DRY)
   principles
 - Avoid unnecessary complexity and always consider the long-term maintainability
   of the code
-- When writing unit tests, try to consider edge cases as well as the main path
-  of success. This will help ensure that the code is robust and can handle
-  unexpected inputs or situations
 - Use the `@actions/core` package for logging over `console` to ensure
   compatibility with GitHub Actions logging features
 
@@ -110,7 +91,6 @@ When creating a pull request (PR), please ensure that:
   them into separate, smaller PRs)
 - Formatting checks pass
 - Linting checks pass
-- Unit tests pass and coverage requirements are met
 - The action has been transpiled to JavaScript and the `dist` directory is
   up-to-date with the latest changes in the `src` directory
 - If necessary, the `README.md` file is updated to reflect any changes in
