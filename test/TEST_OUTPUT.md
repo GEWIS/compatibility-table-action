@@ -1,5 +1,6 @@
-<!-- COMPATIBILITY_TABLE skip:2 -->
+# Test input/output
 
+<!-- COMPATIBILITY_TABLE skip:2 -->
 | Aurora Backoffice | Aurora Core |
 | ----------------- | ----------- |
 | v9.9.9            | v9.9.9+     |
