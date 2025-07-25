@@ -6,9 +6,5 @@
     "noEmit": true
   },
   "exclude": ["dist", "node_modules"],
-  "include": [
-    "src",
-    "eslint.config.mjs",
-    "rollup.config.ts"
-  ]
+  "include": ["src", "eslint.config.mjs", "rollup.config.ts"]
 }
